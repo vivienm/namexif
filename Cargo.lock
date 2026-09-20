@@ -522,7 +522,7 @@ dependencies = [
 [[package]]
 name = "nominal"
 version = "0.2.0"
-source = "git+https://github.com/vivienm/rust-nominal#bdb861303b30e0e384582b72dcc27bd40f4e1e1c"
+source = "git+https://github.com/vivienm/rust-nominal#12e00541db143996469e4359908613536d8b84a1"
 dependencies = [
  "dialoguer",
  "icu_collator",

@@ -7,17 +7,21 @@ lint: fmt clippy typos
 fmt:
     cargo fmt --check
 
-check *args="":
-    cargo check --all-targets {{args}}
+[positional-arguments]
+check *args:
+    cargo check --all-targets "$@"
 
-clippy *args="":
-    cargo clippy --all-targets {{args}}
+[positional-arguments]
+clippy *args:
+    cargo clippy --all-targets "$@"
 
-test *args="":
-    cargo test {{args}}
+[positional-arguments]
+test *args:
+    cargo test "$@"
 
-doc *args="":
-    cargo doc --no-deps {{args}}
+[positional-arguments]
+doc *args:
+    cargo doc --no-deps "$@"
 
 audit:
     cargo audit

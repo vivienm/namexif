@@ -1,6 +1,6 @@
 # Changes here will be overwritten by Copier. NEVER EDIT MANUALLY.
 
-_commit: 125e9e9
+_commit: a046b2f
 _src_path: https://github.com/vivienm/copier-rust
 copyright_holder: Vivien Maisonneuve
 copyright_year: 2023
@@ -8,9 +8,11 @@ forge: github
 github_repo: namexif
 github_user: vivienm
 license: MIT
+nix_flake: false
 package_name: namexif
 project_description: Rename photos according to their EXIF date tag.
 project_name: namexif
+project_slug: namexif
 project_type: application
 rust_toolchain: stable
 user_name: Vivien Maisonneuve

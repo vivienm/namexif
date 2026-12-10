@@ -138,7 +138,7 @@ fn generate_completions(shell: clap_complete::Shell) {
     clap_complete::generate(
         shell,
         &mut <Args as clap::CommandFactory>::command(),
-        clap::crate_name!(),
+        env!("CARGO_BIN_NAME"),
         &mut std::io::stdout(),
     );
 }
